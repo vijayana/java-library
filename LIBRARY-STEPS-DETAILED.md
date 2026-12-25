@@ -18,3 +18,8 @@
 - What: while(true), menu 1 Borrow 2 Return 3 Show 4 Exit, break
 - Learned: !isBorrowed means not borrowed, guard already borrowed
 - Result: PASS
+
+## Step 6 - ArrayList
+- What: ArrayList<String> titles, ArrayList<Boolean> borrowed, add/get/set/size
+- Learned: parallel lists, index = number - 1, bounds check
+- Result: PASS

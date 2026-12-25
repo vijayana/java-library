@@ -10,3 +10,6 @@ Ask borrow yes or no. Yes means book goes out.
 
 ## Step 5
 Menu repeats. Borrow, return, show, exit when done.
+
+## Step 6
+Now many books in a list, borrow by number.
