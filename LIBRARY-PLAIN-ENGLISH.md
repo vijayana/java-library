@@ -16,3 +16,6 @@ Now many books in a list, borrow by number.
 
 ## Step 7
 Each book is one object with its own title, author, status.
+
+## Step 8
+Books saved in file, still there next time you open.

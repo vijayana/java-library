@@ -28,3 +28,9 @@
 - What: Book.java, fields, constructor, toString(), ArrayList<Book>
 - Learned: one object = one book, this.title, new Book(title, author)
 - Result: PASS
+
+## Step 8 - File Saving
+- What: save() PrintWriter, load() BufferedReader, books.txt title,author,isBorrowed
+- Learned: split(","), Boolean.parseBoolean, try/catch IOException
+- Result: PASS
+## Status: COMPLETED
