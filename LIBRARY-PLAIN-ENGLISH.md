@@ -4,3 +4,6 @@ One book on shelf, show title, author, borrowed or available.
 
 ## Step 3
 Library asks you book name and author, then shows it.
+
+## Step 4
+Ask borrow yes or no. Yes means book goes out.

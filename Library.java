@@ -9,7 +9,15 @@ public class Library {
         String author = sc.nextLine();
         boolean isBorrowed = false;
 
-        System.out.println("Welcome to Vijayan Library");
+        System.out.print("Borrow this book? (y/n): ");
+        String choice = sc.nextLine();
+
+        if (choice.equals("y")) {
+            isBorrowed = true;
+            System.out.println("Book borrowed: " + title);
+        } else {
+            System.out.println("Book stays on shelf: " + title);
+        }
         System.out.println("Title: " + title);
         System.out.println("Author: " + author);
         System.out.println("Borrowed: " + isBorrowed);

@@ -8,3 +8,8 @@
 - What: Scanner, nextLine() for title and author
 - Learned: import java.util.Scanner, user input replaces fixed values
 - Result: PASS
+
+## Step 4 - if / else
+- What: choice.equals("y"), set isBorrowed true
+- Learned: String compare with .equals(), not ==
+- Result: PASS
