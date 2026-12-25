@@ -9,18 +9,27 @@ public class Library {
         String author = sc.nextLine();
         boolean isBorrowed = false;
 
-        System.out.print("Borrow this book? (y/n): ");
-        String choice = sc.nextLine();
+        while (true) {
+            System.out.println("\n1. Borrow  2. Return  3. Show  4. Exit");
+            System.out.print("Choice: ");
+            int choice = sc.nextInt();
+            sc.nextLine();
 
-        if (choice.equals("y")) {
-            isBorrowed = true;
-            System.out.println("Book borrowed: " + title);
-        } else {
-            System.out.println("Book stays on shelf: " + title);
+            if (choice == 1) {
+                if (isBorrowed) System.out.println("Already borrowed");
+                else { isBorrowed = true; System.out.println("Borrowed: " + title); }
+            } else if (choice == 2) {
+                if (!isBorrowed) System.out.println("Not borrowed");
+                else { isBorrowed = false; System.out.println("Returned: " + title); }
+            } else if (choice == 3) {
+                System.out.println(title + " by " + author + " | Borrowed: " + isBorrowed);
+            } else if (choice == 4) {
+                System.out.println("Bye");
+                break;
+            } else {
+                System.out.println("Invalid choice");
+            }
         }
-        System.out.println("Title: " + title);
-        System.out.println("Author: " + author);
-        System.out.println("Borrowed: " + isBorrowed);
         sc.close();
     }
 }

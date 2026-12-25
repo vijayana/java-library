@@ -13,3 +13,8 @@
 - What: choice.equals("y"), set isBorrowed true
 - Learned: String compare with .equals(), not ==
 - Result: PASS
+
+## Step 5 - Loop Menu
+- What: while(true), menu 1 Borrow 2 Return 3 Show 4 Exit, break
+- Learned: !isBorrowed means not borrowed, guard already borrowed
+- Result: PASS

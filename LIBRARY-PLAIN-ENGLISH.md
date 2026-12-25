@@ -7,3 +7,6 @@ Library asks you book name and author, then shows it.
 
 ## Step 4
 Ask borrow yes or no. Yes means book goes out.
+
+## Step 5
+Menu repeats. Borrow, return, show, exit when done.
