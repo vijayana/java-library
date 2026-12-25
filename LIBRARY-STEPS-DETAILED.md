@@ -23,3 +23,8 @@
 - What: ArrayList<String> titles, ArrayList<Boolean> borrowed, add/get/set/size
 - Learned: parallel lists, index = number - 1, bounds check
 - Result: PASS
+
+## Step 7 - OOP
+- What: Book.java, fields, constructor, toString(), ArrayList<Book>
+- Learned: one object = one book, this.title, new Book(title, author)
+- Result: PASS

@@ -4,8 +4,7 @@ import java.util.ArrayList;
 public class Library {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        ArrayList<String> titles = new ArrayList<>();
-        ArrayList<Boolean> borrowed = new ArrayList<>();
+        ArrayList<Book> books = new ArrayList<>();
 
         while (true) {
             System.out.println("\n1. Add  2. List  3. Borrow  4. Return  5. Exit");
@@ -15,24 +14,29 @@ public class Library {
 
             if (choice == 1) {
                 System.out.print("Title: ");
-                titles.add(sc.nextLine());
-                borrowed.add(false);
+                String title = sc.nextLine();
+                System.out.print("Author: ");
+                String author = sc.nextLine();
+                books.add(new Book(title, author));
                 System.out.println("Added");
             } else if (choice == 2) {
-                if (titles.isEmpty()) System.out.println("No books");
-                for (int i = 0; i < titles.size(); i++) {
-                    System.out.println((i + 1) + ". " + titles.get(i) + " | Borrowed: " + borrowed.get(i));
+                if (books.isEmpty()) System.out.println("No books");
+                for (int i = 0; i < books.size(); i++) {
+                    System.out.println((i + 1) + ". " + books.get(i));
                 }
             } else if (choice == 3 || choice == 4) {
                 System.out.print("Book number: ");
                 int n = sc.nextInt() - 1;
                 sc.nextLine();
-                if (n < 0 || n >= titles.size()) System.out.println("Invalid number");
-                else if (choice == 3 && borrowed.get(n)) System.out.println("Already borrowed");
-                else if (choice == 4 && !borrowed.get(n)) System.out.println("Not borrowed");
+                if (n < 0 || n >= books.size()) System.out.println("Invalid number");
                 else {
-                    borrowed.set(n, choice == 3);
-                    System.out.println((choice == 3 ? "Borrowed: " : "Returned: ") + titles.get(n));
+                    Book b = books.get(n);
+                    if (choice == 3 && b.isBorrowed) System.out.println("Already borrowed");
+                    else if (choice == 4 && !b.isBorrowed) System.out.println("Not borrowed");
+                    else {
+                        b.isBorrowed = (choice == 3);
+                        System.out.println((choice == 3 ? "Borrowed: " : "Returned: ") + b.title);
+                    }
                 }
             } else if (choice == 5) {
                 System.out.println("Bye");

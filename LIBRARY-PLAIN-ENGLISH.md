@@ -13,3 +13,6 @@ Menu repeats. Borrow, return, show, exit when done.
 
 ## Step 6
 Now many books in a list, borrow by number.
+
+## Step 7
+Each book is one object with its own title, author, status.
